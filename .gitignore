@@ -1,0 +1,39 @@
+# Node & Frontend (Vite)
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+.eslintcache
+
+# Environment
+.env
+.env.*
+!.env.example
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+
+# Deep Learning Models & Datasets
+# Too large for git — generated via scripts
+server/checkpoints/
+server/data/
+*.pth
+*.pt
+*.tflite
+*.onnx
+*.npy
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
